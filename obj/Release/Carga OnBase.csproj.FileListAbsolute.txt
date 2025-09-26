@@ -1,0 +1,39 @@
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\CargaOnBase.exe.config
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\CargaOnBase.exe
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\CargaOnBase.pdb
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\BouncyCastle.Cryptography.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\CsvHelper.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Bcl.HashCode.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Renci.SshNet.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Buffers.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Formats.Asn1.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Memory.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Numerics.Vectors.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Threading.Tasks.Extensions.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.ValueTuple.dll
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\BouncyCastle.Cryptography.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\CsvHelper.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Bcl.HashCode.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\Renci.SshNet.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Buffers.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Formats.Asn1.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Memory.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Numerics.Vectors.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.Threading.Tasks.Extensions.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\bin\Release\System.ValueTuple.xml
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\Carga OnBase.csproj.AssemblyReference.cache
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\Carga_OnBase.View.MainCargaOnBase.resources
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\CargaOnBase.Properties.Resources.resources
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\Carga OnBase.csproj.GenerateResource.cache
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\Carga OnBase.csproj.CoreCompileInputs.cache
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\Carga On.5683D833.Up2Date
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\CargaOnBase.exe
+D:\Proyectos C#\Carga OnBase\Carga OnBase\obj\Release\CargaOnBase.pdb

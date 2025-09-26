@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|d:\\proyectos c#\\carga onbase\\carga onbase\\controller\\fechacargaonbasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:controller\\fechacargaonbasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|d:\\proyectos c#\\carga onbase\\carga onbase\\view\\maincargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:view\\maincargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|d:\\proyectos c#\\carga onbase\\carga onbase\\service\\fechacargaonbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:service\\fechacargaonbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|d:\\proyectos c#\\carga onbase\\carga onbase\\service\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:service\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\view\\maincargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:view\\maincargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\model\\fechacargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79D930F-F9C0-441C-A176-476DAFBB7BC8}|Carga OnBase.csproj|solutionrelative:model\\fechacargaonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FechaCargaOnBaseService.cs",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Service\\FechaCargaOnBaseService.cs",
+              "RelativeDocumentMoniker": "Service\\FechaCargaOnBaseService.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Service\\FechaCargaOnBaseService.cs",
+              "RelativeToolTip": "Service\\FechaCargaOnBaseService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAD4vyUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:40:09.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainCargaOnBase.cs",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\View\\MainCargaOnBase.cs",
+              "RelativeDocumentMoniker": "View\\MainCargaOnBase.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\View\\MainCargaOnBase.cs",
+              "RelativeToolTip": "View\\MainCargaOnBase.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAjwNIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:21:22.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SftpService.cs",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Service\\SftpService.cs",
+              "RelativeDocumentMoniker": "Service\\SftpService.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Service\\SftpService.cs",
+              "RelativeToolTip": "Service\\SftpService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAWwDUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:17:09.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FechaCargaOnBaseController.cs",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Controller\\FechaCargaOnBaseController.cs",
+              "RelativeDocumentMoniker": "Controller\\FechaCargaOnBaseController.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Controller\\FechaCargaOnBaseController.cs",
+              "RelativeToolTip": "Controller\\FechaCargaOnBaseController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAnwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T04:58:42.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainCargaOnBase.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\View\\MainCargaOnBase.cs",
+              "RelativeDocumentMoniker": "View\\MainCargaOnBase.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\View\\MainCargaOnBase.cs [Dise\u00F1o]",
+              "RelativeToolTip": "View\\MainCargaOnBase.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T04:08:27.834Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FechaCargaOnBase.cs",
+              "DocumentMoniker": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Model\\FechaCargaOnBase.cs",
+              "RelativeDocumentMoniker": "Model\\FechaCargaOnBase.cs",
+              "ToolTip": "D:\\Proyectos C#\\Carga OnBase\\Carga OnBase\\Model\\FechaCargaOnBase.cs",
+              "RelativeToolTip": "Model\\FechaCargaOnBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:28:37.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
