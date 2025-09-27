@@ -18,8 +18,8 @@ namespace CargaOnBase.Service
             private readonly string user;
             private readonly string pass;
             private readonly string remotePath;
-
-            public SftpService()
+            public event EventHandler<string> LogEvent;
+        public SftpService()
             {
                 host = ConfigurationManager.AppSettings["SftpHost"];
                 port = int.Parse(ConfigurationManager.AppSettings["SftpPort"]);
@@ -27,8 +27,15 @@ namespace CargaOnBase.Service
                 pass = ConfigurationManager.AppSettings["SftpPass"];
                 remotePath = ConfigurationManager.AppSettings["SftpRemotePath"];
             }
-
-            public void UploadFile(string localFilePath, string remoteFileName)
+        public void LimpiarCarpetaTemp(string rutaCarpeta)
+        {
+            if (Directory.Exists(rutaCarpeta))
+            {
+                // Borra toda la carpeta con su contenido
+                Directory.Delete(rutaCarpeta, true);
+            }
+        }
+        public void UploadFile(string localFilePath, string remoteFileName)
             {
                 using (var client = new SftpClient(host, port, user, pass))
                 {
@@ -72,8 +79,7 @@ namespace CargaOnBase.Service
             return "Archivo descargado";
         }
 
-        public void ListarArchivos()
-            {
+        public void ListarArchivos() {
                 using (var client = new SftpClient(host, port, user, pass))
                 {
                     client.Connect();
@@ -90,6 +96,10 @@ namespace CargaOnBase.Service
 
                     client.Disconnect();
                 }
-            }
+        }
+        protected virtual void OnLog(string mensaje) {
+            LogEvent?.Invoke(this, $"[{DateTime.Now:HH:mm:ss}] {mensaje}");
         }
     }
+
+}

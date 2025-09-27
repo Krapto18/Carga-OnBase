@@ -27,8 +27,42 @@ namespace Carga_OnBase.Controller
                 _view.IniciarProcesoEvent += OnIniciarProceso;
                 _view.InitProcessEvent += OnInitProcess;
         }
+        public async void EjecutarProcesoPrincipal()
+        {
+            _view.AgregarLog("=== INICIANDO PROCESO DE CARGA TIPO DOCUMENTALES ON BASE ===");
+            _view.AgregarLog($"Hola. Fecha:{DateTime.Now} ");
+            try
+            {
+                // Preparar UI para el proceso
+                _view.HabilitarControles(false);
+                _sftpService.LimpiarCarpetaTemp("D:\\Diario\\TipoDocumentalesOnBase\\temp");
+                _view.ReiniciarProgreso();
+                _view.AgregarLog("=== INICIANDO BÚSQUEDA DE ARCHIVO ===");
+                _view.AgregarLog(await _sftpService.DownloadFile("Cartas_Cargos_Onbase.txt",
+                    "D:\\Diario\\TipoDocumentalesOnBase\\temp"));
 
-            private void OnSeleccionarArchivo(object sender, EventArgs e)
+
+                // Ejecutar proceso
+                _cargaActual = await _service.ProcesarArchivoAsync("D:\\Diario\\TipoDocumentalesOnBase\\temp\\Cartas_Cargos_Onbase.txt");
+
+                // Mostrar resultado final
+                MostrarResultadoFinal();
+            }
+            catch (Exception ex)
+            {
+                _view.AgregarLog($"ERROR CRÍTICO: {ex.Message}");
+                _view.MostrarError($"Error durante el proceso: {ex.Message}");
+            }
+            finally
+            {
+                // Restaurar UI
+                _view.HabilitarControles(true);
+                _view.CompletarProgreso();
+            }
+            // Aquí pones lo que haces cuando se lanza InitProcessEvent
+        }
+
+        private void OnSeleccionarArchivo(object sender, EventArgs e)
             {
                 try
                 {
@@ -59,8 +93,8 @@ namespace Carga_OnBase.Controller
             {
                 // Preparar UI para el proceso
                 _view.HabilitarControles(false);
+                _sftpService.LimpiarCarpetaTemp("D:\\Diario\\TipoDocumentalesOnBase\\temp");
                 _view.ReiniciarProgreso();
-                _view.LimpiarLog();
                 _view.AgregarLog("=== INICIANDO BÚSQUEDA DE ARCHIVO ===");
                 _view.AgregarLog(await _sftpService.DownloadFile("Cartas_Cargos_Onbase.txt", 
                     "D:\\Diario\\TipoDocumentalesOnBase\\temp"));

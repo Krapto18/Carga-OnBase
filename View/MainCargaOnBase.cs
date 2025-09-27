@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
+using System.Windows.Forms.PropertyGridInternal;
 
 namespace Carga_OnBase.View
 {
@@ -33,7 +34,7 @@ namespace Carga_OnBase.View
             this.Size = new Size(800, 600);
             this.StartPosition = FormStartPosition.CenterScreen;
             this.MinimumSize = new Size(700, 500);
-            this.Icon = SystemIcons.Application;
+            this.Icon = CargaOnBase.Properties.Resources.iCargaOnBase_ico;
         }
 
         private void InitializeComponent_1()
@@ -74,9 +75,10 @@ namespace Carga_OnBase.View
 
             btnInitProcess = new Button
             {
-                Text = "Init",
+                Text = "Inicio",
                 Size = new Size(90, 35),
                 Location = new Point(330, 15),
+                BackColor = Color.Yellow,
                 UseVisualStyleBackColor = true,
                 Font = new Font("Segoe UI", 9F, FontStyle.Regular)
             };
@@ -114,10 +116,9 @@ namespace Carga_OnBase.View
             // Agregar controles al panel superior
             panelSuperior.Controls.AddRange(new Control[]
             {
-                btnSeleccionarArchivo,
-                btnIniciarProceso,
+                //btnSeleccionarArchivo,
+                //btnIniciarProceso,
                 btnInitProcess,
-                lblRutaArchivo,
                 lblProgreso,
                 progressBar
             });

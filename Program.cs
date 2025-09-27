@@ -1,37 +1,41 @@
 ﻿using Carga_OnBase.Controller;
 using Carga_OnBase.View;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace Carga_OnBase
 {
     internal static class Program
     {
-        /// <summary>
-        /// Punto de entrada principal para la aplicación.
-        /// </summary>
         [STAThread]
-        static void Main()
+        static void Main(string[] args)
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
             try
             {
-                // Crear la vista
-                var mainForm = new MainCargaOnBase();
+                if (args.Length > 0 && args[0].ToLower() == "auto")
+                {
+                    // ⚡ MODO AUTOMÁTICO ⚡
+                    var dummyForm = new MainCargaOnBase();
+                    var controller = new FechaCargaOnBaseController(dummyForm);
+                    controller.InicializarVista();
 
-                // Crear el controlador
-                var controller = new FechaCargaOnBaseController(mainForm);
+                    // Simulamos el botón Iniciar automáticamente
+                    controller.EjecutarProcesoPrincipal();
 
-                // Inicializar la vista
-                controller.InicializarVista();
-
-                // Ejecutar la aplicación
-                Application.Run(mainForm);
+                    // Terminar sin mostrar interfaz
+                    return;
+                }
+                else
+                {
+                    // 🖱️ MODO MANUAL 🖱️
+                    var mainForm = new MainCargaOnBase();
+                    var controller = new FechaCargaOnBaseController(mainForm);
+                    controller.InicializarVista();
+                    Application.Run(mainForm);
+                }
             }
             catch (Exception ex)
             {
